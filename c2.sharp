@@ -1,0 +1,25 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text.RegularExpressions;
+
+namespace HelloWorld
+{
+	public class Program
+	{
+		public static void Main(string[] args)
+		{
+		   try{
+		     int n1=10;
+		     int n2=0;
+		     int res=n1/n2;
+		     
+		     Console.WriteLine(res);
+		   }
+		   catch(DivideByZeroException e)
+		   {
+		     Console.WriteLine("denominator cannot be zero");
+		   }
+		}
+	}
+}
